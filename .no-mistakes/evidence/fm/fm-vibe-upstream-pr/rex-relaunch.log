@@ -1,0 +1,4 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
+WARNING: watcher still down (same stale episode; last beat: 39s ago, grace 300s) - full banner already printed this episode.
+relaunched vibe-live harness=vibe from=vibe model=mistral-5-flash effort=low backend=rex endpoint=01a2cbe7-3f1e-76f5-b8bb-0bacc839e622:01a2cbe7-3f1f-72ab-a93d-b69da0663aa2 worktree={run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treehouse/source-project-9a5829/1/source-project

@@ -1,0 +1,40 @@
+
+  ⡠⣒⠄  ⡔⢄⠔⡄   Mistral Vibe v3.2.4
+ ⢸⠸⣀⡔⢉⠱⣃⡢⣂⡣   Mistral 5 Flash (Preview)[high] · Pay-as-you-go
+  ⠉⠒⠣⠤⠵⠤⠬⠮⠆   Type /help for more information
+
+┌─ Vibe Pro plan ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ You have Vibe Pro, but this API key (MISTRAL_API_KEY from your shell environment) does not use it.                                     │
+│                                                                                                                                        │
+│ MISTRAL_API_KEY in your shell environment overrides any saved sign-in or key. Unset it (e.g. in ~/.zshrc or ~/.bashrc), then quit and  │
+│ run vibe --setup and choose the recommended sign-in option — or set it directly to your Vibe Pro API key.                              │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+┌─ Warnings ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│ • The mouse wheel scrolls the terminal, not this conversation.                                                                         │
+│   tmux has mouse off; add to ~/.tmux.conf:                                                                                             │
+│   set -g mouse on                                                                                                                      │
+│   Until then, scroll with Shift+↑↓. Ctrl+X then h hides tmux warnings.                                                                 │
+│ • Shift+Enter sends the prompt in tmux.                                                                                                │
+│   For a new line, add to ~/.tmux.conf, then restart tmux and Vibe:                                                                     │
+│   set -s extended-keys on                                                                                                              │
+│   Until then, Ctrl+J starts a new line. Ctrl+X then h hides tmux warnings.                                                             │
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                   ⌕ search
+─────────────────────────────────────────────────────────────────────────────────────────── Mistral 5 Flash (Preview)[high] · auto approve ─
+>
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Ctrl+X navigate ─
+← sessions · …/filippo.vicentini/.no-mistakes/worktrees/1d7571b5df81/01MB5WHBRV15R1P3RB30QM6XQD/.test-lab-tmp/modal.Ogfo7Y/project  ctx   0%

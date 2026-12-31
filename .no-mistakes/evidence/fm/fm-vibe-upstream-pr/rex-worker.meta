@@ -1,0 +1,16 @@
+window=01a2cbe7-3f1e-76f5-b8bb-0bacc839e622:01a2cbe7-3f1f-72ab-a93d-b69da0663aa2
+endpoint_task_id=vibe-live
+worktree={run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treehouse/source-project-9a5829/1/source-project
+project={run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/source-project
+harness=vibe
+kind=scout
+tasktmp=/tmp/fm-vibe-live
+model=mistral-5-flash
+effort=low
+spawn_gen=s1798717301.4091514.17615
+backend=rex
+rex_server=unix:///tmp/fml.LDfv0p/rex.sock
+rex_session_id=session:01a2cbe7-3f1e-76f5-b8bb-0bacc839e622
+rex_window_id=window:01a2cbe7-3f41-782e-a361-4a918866dc07
+rex_block_id=block:01a2cbe7-3f1f-72ab-a93d-b69da0663aa2
+control_relaunch_tx=4087695.20261231T114137Z.32565

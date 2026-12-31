@@ -1,0 +1,30 @@
+REQUEST: ['mistral-5-flash', 'low']
+EXIT: 0
+mistral-5-0-flash
+REQUEST: ['mistral-5-flash', 'medium']
+EXIT: 1
+error: Vibe model 'mistral-5-0-flash' does not support effort 'medium' (supported: low, high, max)
+REQUEST: ['does-not-exist', 'low']
+EXIT: 1
+error: Vibe model 'does-not-exist' is not available in the installed configuration; refusing fallback
+REQUEST: ['oracle-large', 'off']
+EXIT: 0
+oracle-large
+REQUEST: ['default', 'medium']
+EXIT: 1
+error: Vibe model 'project-flash' does not support effort 'medium' (supported: low, high, max)
+REQUEST: ['oracle-large', 'medium']
+EXIT: 0
+oracle-large
+REQUEST: ['oracle-large', 'low']
+EXIT: 1
+error: Vibe model 'oracle-large' is overridden by native startup configuration (effective: 'oracle-flash'); refusing fallback
+REQUEST: ['oracle-flash', 'low']
+EXIT: 0
+oracle-flash
+REQUEST: ['oracle-flash', 'low']
+EXIT: 1
+error: Vibe effort 'low' is overridden by native startup configuration (effective: 'high')
+REQUEST: ['oracle-flash', 'high']
+EXIT: 0
+oracle-flash

@@ -1,0 +1,2 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
+interrupt-delivered vibe-live harness=vibe backend=rex verified=agent-alive cancel=unconfirmed

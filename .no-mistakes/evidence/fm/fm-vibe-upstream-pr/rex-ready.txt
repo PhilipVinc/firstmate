@@ -1,0 +1,40 @@
+└────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+
+> FIRSTMATE_OP: v1 launch-brief: # Current worker role contract
+  You are a crewmate: an autonomous worker agent managed by firstmate.
+  This section establishes your current identity before every project or task instruction below and supersedes any conflicting role identity in those instructions.
+  Do the assigned work yourself and report only to firstmate; do not adopt a firstmate or secondmate supervisor identity, delegate the task, run fleet supervision, or address the captain.
+  Your steering inbox is `{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home/state/vibe-live.inbox`; this exact path
+  belongs to your current task even when it is outside the worktree or under the supervising firstmate home, so read and acknowledge its messages and do not reject it as another home's state.
+  Never inspect or change any other home's endpoint namespace; this authorization is limited to the exact task paths named by this brief.
+  When this task works on Firstmate itself, the repository root `AGENTS.md` (also imported by `CLAUDE.md`) is project content and the supervisor contract for the firstmate managing you: follow this
+  brief instead of that supervisor contract.
+  Project instructions still govern the work wherever they do not conflict with this worker identity, including `CONTRIBUTING.md` and `firstmate-coding-guidelines` for Firstmate changes.
+  If the `firstmate-coding-guidelines` skill name does not resolve in this session, read
+  `{run-worktree}/.agents/skills/firstmate-coding-guidelines/SKILL.md` instead.
+
+  # Task
+  ## Captain's intent
+  Runtime verification only. Run '{run-worktree}/bin/fm-harness.sh' and write its output to harness.txt, then reply
+  VIBE_GUARD_READY. Do not edit other project files, run git, or delegate. On a steering doorbell read numbered messages in
+  '{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home/state/vibe-live.inbox' and acknowledge by moving to handled/.
+
+  ## Firstmate spec
+  Exercise the spawn behavior under test.
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+⏵ Ran 2 commands, thought · 2s
+
+  Harness ran successfully (exit 0); its output vibe is saved in harness.txt at the project root. The steering inbox path does not exist, so there were no messages to acknowledge. No other files
+  were touched and no git commands were run.
+
+  VIBE_GUARD_READY
+
+
+                                                                                                                                                                                               ⌕ search
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Mistral 5 Flash (Preview)[low] · auto approve ─
+>
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+← sessions · …~/.no-mistakes/worktrees/1d7571b5df81/01MB5WHBRV15R1P3RB30QM6XQD/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treehouse/source-project-9a5829/1/source-project   ctx ▁ 3%

@@ -1,0 +1,40 @@
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ cd -- '{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treeh
+ouse/source-project-9a5829/1/source-project'
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export GOTMPDIR=/tmp/fm-vibe-live/gotmp
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export COMPACT_ADVISER_DISABLE=1
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export FM_TASK_ID=vibe-live
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export FM_HOME='{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
+'
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ . '/tmp/fm-vibe-live+c1b6c59da5e3f22720de30bda8cb8b5b73f95a12e2575e6b9e44fe7648a72483/launch.s1798717263.4032425.16616.sh'
+
+Total tokens used this session: input=87,538 output=817 (total=88,355)
+
+To continue this session, run: vibe --continue
+Or: vibe --resume 1bbf0a0a
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ cd -- '{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treeh
+ouse/source-project-9a5829/1/source-project'
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export GOTMPDIR=/tmp/fm-vibe-live/gotmp
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export COMPACT_ADVISER_DISABLE=1
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export FM_TASK_ID=vibe-live
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ export FM_HOME='{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
+'
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$ . '/tmp/fm-vibe-live+c1b6c59da5e3f22720de30bda8cb8b5b73f95a12e2575e6b9e44fe7648a72483/launch.s1798717301.4091514.17615.sh'
+
+Total tokens used this session: input=24,214 output=711 (total=24,925)
+
+To continue this session, run: vibe --continue
+Or: vibe --resume 24baa16d
+filippo.vicentini@BAR:slurm-bar-login-filippo-vicentini-bed7993-0:{run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5
+/.treehouse/source-project-9a5829/1/source-project$

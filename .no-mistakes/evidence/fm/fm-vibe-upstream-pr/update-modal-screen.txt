@@ -1,0 +1,40 @@
+
+  ⡠⣒⠄  ⡔⢄⠔⡄   Mistral Vibe v3.2.4
+ ⢸⠸⣀⡔⢉⠱⣃⡢⣂⡣   Mistral 5 Flash (Preview)[low]
+  ⠉⠒⠣⠤⠵⠤⠬⠮⠆   Type /help for more information
+
+  └ App server closed unexpectedly. Press Ctrl+C to exit.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                                   ⌕ search
+─────────────────────────────────────────────────────────────────────────────────────────── Mistral 5 Flash (Preview)[low] · smart approve ─
+>
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Ctrl+X navigate ─
+{run-worktree}/.test-lab-tmp/modal.mQsTUC/project  ctx   0%

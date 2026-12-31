@@ -1,0 +1,2 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/home
+spawned vibe-live harness=vibe kind=scout window=firstmate:fm-vibe-live worktree={run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project

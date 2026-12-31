@@ -1,0 +1,8 @@
+Installed CLI: vibe 3.2.4
+Native TUI launched at 140 columns x 40 rows on private fm-lab tmux sockets.
+Attempt 1: fresh separate HOME and VIBE_HOME, VIBE_ENABLE_UPDATE_CHECKS=false, synthetic [update_cache] latest_version=3.2.9 dismissed_version=3.2.7. Native UI showed account sign-in reminder; expected upgrade dialog was absent (bounded 30-second wait).
+Attempt 2: warmed Vibe home placed at isolated HOME/.vibe; deferred account reminder with Escape. Native UI reached normal composer; upgrade dialog absent.
+Attempt 3: warmed isolated HOME/.vibe, VIBE_ENABLE_UPDATE_CHECKS=true, reminder deferred. Native UI reached normal composer; upgrade dialog absent after 30 seconds.
+The real fm-spawn cached-update refusal and dismissal preflight were independently verified; see update-cache-live.log. No native upgrade-modal composer/steering result is claimed.
+
+RESOLVED: the real vibe --check-upgrade fetched 3.2.10 and wrote its native update cache (including stored_at_timestamp/source/source_stored_at). Normal startup with VIBE_ENABLE_UPDATE_CHECKS=false then displayed Update now / Continue with current version. The live tmux composer state was unknown, which withholds automatic input submission. See native-upgrade-composer.log and native-startup-upgrade-screen.html. No update was selected.

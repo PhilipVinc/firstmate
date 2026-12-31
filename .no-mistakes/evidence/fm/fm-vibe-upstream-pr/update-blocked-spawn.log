@@ -1,0 +1,2 @@
+fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/cache.lDhJgs/home
+error: Vibe 3.2.4 has a cached update prompt (3.2.4 -> 3.2.9) in {run-worktree}/.test-lab-tmp/cache.lDhJgs/vibe/cache.toml that blocks unattended startup; run 'vibe' once and choose 'Continue with current version' before spawning

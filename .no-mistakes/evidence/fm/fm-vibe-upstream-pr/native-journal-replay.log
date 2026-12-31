@@ -1,0 +1,7 @@
+Original native completed worker session: idle
+Native record with closing brace but no commit newline: unknown
+Commit newline restored: idle
+Native in-progress envelope overrides stale empty checkpoint: busy
+Full native journal reaches completed envelope: idle
+Two sessions for same worker directory: unknown
+Missing native projection: unknown

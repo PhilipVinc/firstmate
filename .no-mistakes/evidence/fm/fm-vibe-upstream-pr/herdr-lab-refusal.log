@@ -1,0 +1,9 @@
+COMMAND: bash bin/fm-herdr-lab.sh name vibe-gate
+EXIT: 1
+fm-herdr-lab: session 'fm-lab-vibe-gate-3703970-16722' would bind a 104-byte socket path, over the 103-byte sun_path limit: ~/.config/herdr/sessions/fm-lab-vibe-gate-3703970-16722/herdr-client.sock
+COMMAND: bash bin/fm-herdr-lab.sh prepare fm-lab-vibe-gate
+EXIT: 1
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session
+COMMAND: XDG_CONFIG_HOME=.test-lab-tmp/h bash bin/fm-herdr-lab.sh prepare fm-lab-vibe
+EXIT: 1
+fm-herdr-lab: fleet-state tripwire requires exactly one running default session

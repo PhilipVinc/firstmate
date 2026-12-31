@@ -1,0 +1,62 @@
+{
+  "session_id": "743cb708-07c2-3e63-5477-1dbf1182abf5",
+  "parent_session_id": null,
+  "start_time": "2026-12-31T11:41:42.103000+00:00",
+  "end_time": "2026-12-31T11:41:54.558000+00:00",
+  "git_commit": null,
+  "git_branch": null,
+  "environment": {
+    "working_directory": "{run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project"
+  },
+  "origin_directory": "{run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project",
+  "username": "filippo.vicentini",
+  "child_sessions": [],
+  "loops": [],
+  "title": "Firstmate harness verification",
+  "title_source": "auto",
+  "bumped_at": "2026-12-31T11:41:43.268375+00:00",
+  "pinned_at": null,
+  "archived_at": null,
+  "unseen_at": "2026-12-31T11:41:52.269521+00:00",
+  "seen_at": "2026-12-31T11:41:54.710911+00:00",
+  "experiments": null,
+  "config": {
+    "active_model": "mistral-5-0-flash",
+    "model_name": "mistral-5-0-flash"
+  },
+  "runtime_path": "session_api",
+  "context_tokens": 12571,
+  "context_tokens_position": 6,
+  "runtime": "local",
+  "first_prompt_preview": null,
+  "import_provenance": null,
+  "created_worktree": null,
+  "project": null,
+  "artifacts": [],
+  "dismissed_artifacts": [],
+  "worktrees": [],
+  "owed_replies": [],
+  "retried_turn_ids": [],
+  "awaiting_answer_from": null,
+  "spawned_by_session_id": null,
+  "started_by_session_id": null,
+  "earlier_session_ids": [],
+  "cleared_into": null,
+  "started_session_ids": [],
+  "pending_context_notes": [],
+  "repository_root": "{run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/source-project",
+  "checkout_root": "{run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project",
+  "skill_pins": [],
+  "token_usage": {
+    "input_tokens": 24243,
+    "output_tokens": 711,
+    "total_tokens": 24954,
+    "cached_input_tokens": 12288
+  },
+  "context_usage": {
+    "input_tokens": 12571,
+    "output_tokens": 0,
+    "total_tokens": 12571,
+    "cached_input_tokens": 0
+  }
+}

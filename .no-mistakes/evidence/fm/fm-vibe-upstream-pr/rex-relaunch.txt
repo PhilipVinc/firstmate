@@ -1,0 +1,40 @@
+  If the `firstmate-coding-guidelines` skill name does not resolve in this session, read                                                                                                               ▄
+  `{run-worktree}/.agents/skills/firstmate-coding-guidelines/SKILL.md` instead.                                       █
+                                                                                                                                                                                                       █
+  # Task                                                                                                                                                                                               █
+  ## Captain's intent                                                                                                                                                                                  █
+  Runtime verification only. Run '{run-worktree}/bin/fm-harness.sh' and write its output to harness.txt, then reply   █
+  VIBE_GUARD_READY. Do not edit other project files, run git, or delegate. On a steering doorbell read numbered messages in                                                                            █
+  '{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home/state/vibe-live.inbox' and acknowledge by moving to handled/.  █
+                                                                                                                                                                                                       █
+  ## Firstmate spec                                                                                                                                                                                    █
+  Exercise the spawn behavior under test.                                                                                                                                                              █
+                                                                                                                                                                                                       █
+  ## Progress note (2026-12-31T11:41:37Z)                                                                                                                                                              █
+                                                                                                                                                                                                       █
+  This task was relaunched. Continue from here; the local copy and every                                                                                                                               █
+  uncommitted change are exactly as the previous worker left them.                                                                                                                                     █
+                                                                                                                                                                                                       █
+  First, check your instruction inbox: list it with                                                                                                                                                    █
+  `find '{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home/state/vibe-live.inbox' -maxdepth 1 -name '*.msg'         █
+  2>/dev/null | sort -V`, act on                                                                                                                                                                       █
+  each message in numeric order, then mv each handled file into                                                                                                                                        █
+  '{run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home/state/vibe-live.inbox/handled/'. A steer sent before the       █
+  relaunch survives there.                                                                                                                                                                             █
+                                                                                                                                                                                                       █
+  Runtime verification only: reply VIBE_GUARD_RELAUNCH_OK and do no other work.                                                                                                                        █
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── █
+                                                                                                                                                                                                       █
+⏵ Thought                                                                                                                                                                                              █
+                                                                                                                                                                                                       █
+  I’ll check the specified inbox first, then follow any numbered steering messages in order.                                                                                                           █
+                                                                                                                                                                                                       █
+⏵ Ran 1 command, thought · 1s                                                                                                                                                                          █
+                                                                                                                                                                                                       █
+  VIBE_GUARD_RELAUNCH_OK                                                                                                                                                                               █
+
+                                                                                                                                                                                               ⌕ search
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Mistral 5 Flash (Preview)[low] · auto approve ─
+>
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+← sessions · …~/.no-mistakes/worktrees/1d7571b5df81/01MB5WHBRV15R1P3RB30QM6XQD/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treehouse/source-project-9a5829/1/source-project   ctx ▁ 3%

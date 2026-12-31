@@ -1,0 +1,3 @@
+COMMAND: vibe --check-upgrade (isolated HOME/VIBE_HOME; 140x40 pty; no input supplied)
+EXIT: -15
+┌────────────────────────────────────────────────────────────────────┐│││A new Vibe release is available││3.2.4→3.2.10││││ Update now Cancelupgrade││││←→ navigate  Enter select│││││└────────────────────────────────────────────────────────────────────┘

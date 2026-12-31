@@ -1,0 +1,2 @@
+not ok - vibe 3.2.4 (tmux): spawn refused: fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.z6rzHt/home
+error: Vibe model 'mistral-5-flash' is not available in the installed configuration; refusing fallback

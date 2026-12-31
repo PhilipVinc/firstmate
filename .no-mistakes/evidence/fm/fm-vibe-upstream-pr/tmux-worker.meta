@@ -1,0 +1,11 @@
+window=firstmate:fm-vibe-live
+endpoint_task_id=vibe-live
+worktree={run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project
+project={run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/source-project
+harness=vibe
+kind=scout
+tasktmp=/tmp/fm-vibe-live
+model=mistral-5-flash
+effort=low
+spawn_gen=s1798717294.4081127.28822
+control_relaunch_tx=4077020.20261231T114131Z.14100
