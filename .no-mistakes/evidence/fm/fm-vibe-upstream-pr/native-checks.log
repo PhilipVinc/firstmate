@@ -1,0 +1,13 @@
+explicit model and low accepted exit=0 oracle-large 
+model scoped off accepted exit=0 oracle-large 
+Flash medium refused exit=1  error: Vibe model 'oracle-flash' does not support effort 'medium' (supported: low, high, max)
+Flash off refused exit=1  error: Vibe model 'oracle-flash' does not support effort 'off' (supported: low, high, max)
+unknown model refuses fallback exit=1  error: Vibe model 'nonexistent-model' is not available in the installed configuration; refusing fallback
+dotenv changes effort-only effective model before launch exit=1  error: Vibe model 'oracle-flash' does not support effort 'medium' (supported: low, high, max)
+dotenv Flash low accepted exit=0 oracle-flash 
+utf-8-sig fragment snapshot exit=0 {"env": {"HOME": "{run-worktree}/.vibe-validation/checks/home", "VIBE_ENABLE_UPDATE_CHECKS": "false", "VIBE_HOME": "{run-worktree}/.vibe-validation/checks/home"}, "unset": ["CUSTOM_PROVIDER_API_KEY", "MISTRAL_API_KEY"]} 
+utf-8-sig provider credential allowlist refused exit=1  error: vibe cannot launch when config/launch-env-allowlist forwards CUSTOM_PROVIDER_API_KEY; Vibe reads credentials from $VIBE_HOME/.env so preflight and execution match
+utf-16 fragment snapshot exit=0 {"env": {"HOME": "{run-worktree}/.vibe-validation/checks/home", "VIBE_ENABLE_UPDATE_CHECKS": "false", "VIBE_HOME": "{run-worktree}/.vibe-validation/checks/home"}, "unset": ["CUSTOM_PROVIDER_API_KEY", "MISTRAL_API_KEY"]} 
+utf-16 provider credential allowlist refused exit=1  error: vibe cannot launch when config/launch-env-allowlist forwards CUSTOM_PROVIDER_API_KEY; Vibe reads credentials from $VIBE_HOME/.env so preflight and execution match
+startup modal preflight refuses cached upgrade exit=1  error: Vibe 3.2.4 has a cached update prompt (3.2.4 -> 3.2.9) in {run-worktree}/.vibe-validation/checks/home/cache.toml that blocks unattended startup; run 'vibe' once and choose 'Continue with current version' before spawning
+dismissed cached upgrade permits launch exit=0  

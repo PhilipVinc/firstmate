@@ -1,16 +1,16 @@
-classify() -> busy vibe-session
-harness_written() -> yes
-reply_seen(VIBE_GUARD_READY) -> yes
-classify() -> idle vibe-session
-agent() -> alive
-composer() -> empty
-composer() -> pending
-composer() -> empty
-reply_seen(VIBE_GUARD_STEER_OK) -> yes
-classify() -> idle vibe-session
-agent() -> alive
-agent() -> dead
-reply_seen(VIBE_GUARD_RELAUNCH_OK) -> yes
-classify() -> idle vibe-session
-agent() -> dead
-ok - vibe 3.2.4 (tmux): real spawn, ancestry, busy/idle, draft, steer, interrupt, exit and replacement reply (model mistral-5-flash; effort low)
+classify => busy vibe-session
+harness_written => yes
+reply_seen => yes
+classify => idle vibe-session
+agent => alive
+composer => empty
+composer => pending
+composer => empty
+reply_seen => yes
+classify => idle vibe-session
+agent => alive
+agent => dead
+reply_seen => yes
+classify => idle vibe-session
+agent => dead
+ok - vibe 3.2.4 (tmux): real spawn, ancestry, busy/idle, draft, steer, interrupt, exit and replacement reply (model lab-model; effort low)

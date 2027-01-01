@@ -1,2 +1,1 @@
-fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.8h41dB/home
-spawned vibe-live harness=vibe kind=scout window=01a2cbe7-3f1e-76f5-b8bb-0bacc839e622:01a2cbe7-3f1f-72ab-a93d-b69da0663aa2 worktree={run-worktree}/.test-lab-tmp/fm-treehouse-pool.AbaLR5/.treehouse/source-project-9a5829/1/source-project
+spawned vibe-live harness=vibe kind=scout window=01a2d11a-3991-7af1-b5ab-1f2f62737dad:01a2d11a-3991-7d95-b4e3-d54aed70ce11 worktree={run-worktree}/.vibe-validation/tmp/fm-treehouse-pool.nLtH6b/.treehouse/source-project-13683e/1/source-project

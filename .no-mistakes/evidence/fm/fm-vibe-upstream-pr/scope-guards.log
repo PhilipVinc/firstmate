@@ -1,0 +1,8 @@
+secondmate exit=1
+error: vibe is a verified crewmate/scout adapter only and cannot run a secondmate; it has no primary supervision protocol. Select a harness verified for secondmates.
+raw-launch exit=1
+error: vibe requires its verified launch template; raw launch commands are unsupported
+backend exit=1
+error: vibe is verified on the tmux, herdr, and rex backends only; select backend tmux, herdr, or rex
+primary pin exit=2
+error: FM_SUPERVISION_PRIMARY_HARNESS='vibe' names no known harness; refusing to resolve the supervision branch's harness

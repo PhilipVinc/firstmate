@@ -1,2 +1,1 @@
-fm-gate-refuse: gate agent lifecycle permitted only against lab home {run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/home
-stopped vibe-live harness=vibe backend=tmux endpoint=firstmate:fm-vibe-live worktree={run-worktree}/.test-lab-tmp/vibe-guard.GNmSOs/treehouse-pool/.treehouse/source-project-703703/1/source-project
+stopped vibe-live harness=vibe backend=tmux endpoint=firstmate:fm-vibe-live worktree={run-worktree}/.vibe-validation/tmp/vibe-guard.rFQ8AT/worker-project

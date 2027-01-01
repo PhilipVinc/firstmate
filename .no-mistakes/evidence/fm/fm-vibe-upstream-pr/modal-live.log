@@ -1,0 +1,3 @@
+error: Vibe 3.2.4 has a cached update prompt (3.2.4 -> 3.2.9) in {run-worktree}/.vibe-validation/modal-vibe/cache.toml that blocks unattended startup; run 'vibe' once and choose 'Continue with current version' before spawning
+Real Vibe startup dialog composer => unknown
+Cached upgrade was refused; native startup dialog cannot authorize input.

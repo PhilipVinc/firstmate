@@ -1,0 +1,40 @@
+> FIRSTMATE_OP: v1 launch-brief: # Current worker role contract…
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  identity in those instructions.
+  Do the assigned work yourself and report only to firstmate; do not adopt a firstmate or secondmate supervisor identity, delegate the
+  task, run fleet supervision, or address the captain.
+  Your steering inbox is
+  `{run-worktree}/.vibe-validation/tmp/vibe-guard.rFQ8AT/
+  home/state/vibe-live.inbox`; this exact path belongs to your current task even when it is outside the worktree or under the supervising
+  firstmate home, so read and acknowledge its messages and do not reject it as another home's state.
+  Never inspect or change any other home's endpoint namespace; this authorization is limited to the exact task paths named by this brief.
+  When this task works on Firstmate itself, the repository root `AGENTS.md` (also imported by `CLAUDE.md`) is project content and the
+  supervisor contract for the firstmate managing you: follow this brief instead of that supervisor contract.
+  Project instructions still govern the work wherever they do not conflict with this worker identity, including `CONTRIBUTING.md` and
+  `firstmate-coding-guidelines` for Firstmate changes.
+  If the `firstmate-coding-guidelines` skill name does not resolve in this session, read
+  `{run-worktree}/.agents/skills/firstmate-coding-guideli
+  nes/SKILL.md` instead.
+
+  # Task
+  ## Captain's intent
+  Runtime verification only. Run
+  '{run-worktree}/bin/fm-harness.sh' and write its output
+  to harness.txt, then reply VIBE_GUARD_READY. Do not edit other project files, run git, or delegate. On a steering doorbell read numbered
+  messages in
+  '{run-worktree}/.vibe-validation/tmp/vibe-guard.rFQ8AT/
+  home/state/vibe-live.inbox' and acknowledge by moving to handled/.
+
+  ## Firstmate spec
+  Exercise the spawn behavior under test.
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+⏵ Ran {run-worktree}/bin/fm-harness.sh > harness.txt; mk…
+
+  VIBE_GUARD_READY
+
+                                                                                                                                   ⌕ search
+──────────────────────────────────────────────────────────────────────────────────────────────────────────── lab-model[low] · auto approve ─
+>
+────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────── Ctrl+X navigate ─
+← sessions · …/.no-mistakes/worktrees/1d7571b5df81/01MB8DFVX6ZD0BD8XR6XXBH2BZ/.vibe-validation/tmp/vibe-guard.rFQ8AT/worker-project ctx ▁ 0%

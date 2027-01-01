@@ -1,0 +1,5 @@
+Native completed Vibe journal => idle
+Uncommitted native-format tail refuses idle => unknown
+Committed busy envelope overrides idle checkpoint => busy
+Committed completion becomes idle => idle
+Two matching sessions refuse idle => unknown

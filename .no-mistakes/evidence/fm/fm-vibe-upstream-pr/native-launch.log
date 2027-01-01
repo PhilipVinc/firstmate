@@ -1,0 +1,103 @@
+exit 0
+[
+  {
+    "id": "message-f43ca571d8151e2622af3131",
+    "sessionId": "46e231f0-e2f8-3652-05bd-b9e4c3689735",
+    "turnId": "turn-cecf147c2449bcf6812f31efa9b23da0",
+    "inputEntryId": null,
+    "createdAt": 1798804160803,
+    "updatedAt": 1798804160803,
+    "generationStatus": "completed",
+    "relatedEntryId": null,
+    "type": "message",
+    "role": "user",
+    "content": [
+      {
+        "type": "text",
+        "text": "Reply VIBE_GUARD_READY"
+      }
+    ],
+    "source": "turn_start",
+    "userDisplayContent": null,
+    "outcome": null
+  },
+  {
+    "id": "effect-8433a9cd-249c-560e-8c60-54e407a995d7",
+    "sessionId": "46e231f0-e2f8-3652-05bd-b9e4c3689735",
+    "turnId": "turn-cecf147c2449bcf6812f31efa9b23da0",
+    "inputEntryId": "message-f43ca571d8151e2622af3131",
+    "createdAt": 1798804161875,
+    "updatedAt": 1798804162118,
+    "generationStatus": "completed",
+    "relatedEntryId": null,
+    "type": "effect",
+    "title": "file_system.bash",
+    "detail": {
+      "toolName": "file_system.bash",
+      "display": {
+        "summary": "bash: {run-worktree}/bin/fm-harness.sh > harness.txt",
+        "content": null,
+        "suffix": "",
+        "verb": "Running",
+        "message": "{run-worktree}/bin/fm-harness.sh > harness.txt",
+        "settledVerb": "Ran",
+        "settledMessage": "{run-worktree}/bin/fm-harness.sh > harness.txt",
+        "statusText": "Running command"
+      },
+      "kind": "shell",
+      "input": {
+        "command": "{run-worktree}/bin/fm-harness.sh > harness.txt"
+      }
+    },
+    "state": {
+      "status": "completed",
+      "output": {
+        "stdout": "",
+        "stderr": "",
+        "output": "",
+        "truncated": false
+      },
+      "outputText": "",
+      "durationMs": 0.0,
+      "display": {
+        "success": true,
+        "verb": "Ran",
+        "message": "{run-worktree}/bin/fm-harness.sh > harness.txt",
+        "warnings": [],
+        "approvalNote": null,
+        "suffix": ""
+      },
+      "decision": "execute",
+      "approvalType": "always",
+      "approvalSource": "bypass"
+    },
+    "toolCallId": "lab_call"
+  },
+  {
+    "id": "assistant-9c67de77-8275-5786-823a-8be8c32dccca",
+    "sessionId": "46e231f0-e2f8-3652-05bd-b9e4c3689735",
+    "turnId": "turn-cecf147c2449bcf6812f31efa9b23da0",
+    "inputEntryId": "message-f43ca571d8151e2622af3131",
+    "createdAt": 1798804163151,
+    "updatedAt": 1798804163151,
+    "generationStatus": "completed",
+    "relatedEntryId": null,
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "VIBE_GUARD_READY"
+      }
+    ],
+    "source": "harness",
+    "userDisplayContent": null,
+    "outcome": {
+      "type": "committed"
+    }
+  }
+]
+
+Reading API keys from the system keyring (set them as environment variables to skip this)
+
+snapshot {"env": {"HOME": "{run-worktree}/.vibe-validation/native/home", "VIBE_ENABLE_UPDATE_CHECKS": "false", "VIBE_HOME": "{run-worktree}/.vibe-validation/native/home"}, "unset": ["LAB_API_KEY", "MISTRAL_API_KEY"]}
